@@ -1,0 +1,10 @@
+realworld-backend/common/database.go:17:	Init			100.0%
+realworld-backend/common/database.go:29:	TestDBInit		100.0%
+realworld-backend/common/database.go:41:	TestDBFree		100.0%
+realworld-backend/common/database.go:48:	GetDB			100.0%
+realworld-backend/common/utils.go:19:		RandString		100.0%
+realworld-backend/common/utils.go:32:		GenToken		100.0%
+realworld-backend/common/utils.go:52:		NewValidatorError	100.0%
+realworld-backend/common/utils.go:70:		NewError		100.0%
+realworld-backend/common/utils.go:80:		Bind			100.0%
+total:						(statements)		100.0%
