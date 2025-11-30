@@ -1,2 +1,6 @@
 CLAUDE.md
 gorm.db
+
+# K6 test result files (too large for git)
+**/k6-tests/*-test-results.json
+**/k6-tests/*-test-results.js
