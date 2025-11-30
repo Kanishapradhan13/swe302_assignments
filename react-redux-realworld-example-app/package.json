@@ -3,16 +3,18 @@
   "version": "0.1.0",
   "private": true,
   "devDependencies": {
-    "@testing-library/jest-dom": "^5.17.0",
-    "@testing-library/react": "^11.2.7",
+    "@testing-library/jest-dom": "^5.11.0",
+    "@testing-library/react": "^10.4.9",
     "@testing-library/user-event": "^13.5.0",
     "cross-env": "^5.1.4",
+    "cypress": "^14.5.4",
+    "dom-accessibility-api": "^0.3.0",
     "react-scripts": "1.1.1",
     "redux-mock-store": "^1.5.5"
   },
   "dependencies": {
     "history": "^4.6.3",
-    "marked": "^0.3.6",
+    "marked": "^4.0.10",
     "prop-types": "^15.5.10",
     "react": "^16.3.0",
     "react-dom": "^16.3.0",
@@ -23,7 +25,7 @@
     "redux": "^3.6.0",
     "redux-devtools-extension": "^2.13.2",
     "redux-logger": "^3.0.1",
-    "superagent": "^3.8.2",
+    "superagent": "^10.2.3",
     "superagent-promise": "^1.1.0"
   },
   "scripts": {
@@ -35,12 +37,8 @@
   "optionalDependencies": {
     "fsevents": "^2.3.2"
   },
-  "jest": {
-    "transformIgnorePatterns": [
-      "node_modules/(?!(dom-accessibility-api)/)"
-    ],
-    "moduleNameMapper": {
-      "\\.(css|less|scss|sass)$": "<rootDir>/__mocks__/styleMock.js"
-    }
+  "overrides": {
+    "form-data": "^4.0.4",
+    "ansi-html": "^0.0.8"
   }
 }

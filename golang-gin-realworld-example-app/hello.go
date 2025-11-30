@@ -19,6 +19,15 @@ func Migrate(db *gorm.DB) {
 	db.AutoMigrate(&articles.FavoriteModel{})
 	db.AutoMigrate(&articles.ArticleUserModel{})
 	db.AutoMigrate(&articles.CommentModel{})
+
+	// Add performance indexes
+	db.Model(&articles.ArticleModel{}).AddIndex("idx_article_created_at", "created_at")
+	db.Model(&articles.ArticleModel{}).AddIndex("idx_article_author_id", "author_id")
+	db.Model(&articles.CommentModel{}).AddIndex("idx_comment_article_id", "article_id")
+	db.Model(&articles.FavoriteModel{}).AddIndex("idx_favorite_favorite_id", "favorite_id")
+	db.Model(&articles.FavoriteModel{}).AddIndex("idx_favorite_favorite_by_id", "favorite_by_id")
+	db.Model(&users.FollowModel{}).AddIndex("idx_follow_following_id", "following_id")
+	db.Model(&users.FollowModel{}).AddIndex("idx_follow_followed_by_id", "followed_by_id")
 }
 
 func main() {

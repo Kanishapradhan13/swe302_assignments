@@ -1,0 +1,783 @@
+# npm audit report
+
+ajv  <6.12.3
+Severity: moderate
+Prototype Pollution in Ajv - https://github.com/advisories/GHSA-v88g-cgmw-v5xw
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/ajv
+  ajv-keywords  2.1.1
+  Depends on vulnerable versions of ajv
+  node_modules/ajv-keywords
+  eslint  4.0.0-alpha.0 - 7.2.0
+  Depends on vulnerable versions of ajv
+  Depends on vulnerable versions of cross-spawn
+  Depends on vulnerable versions of inquirer
+  node_modules/eslint
+    react-scripts  >=0.1.0
+    Depends on vulnerable versions of autoprefixer
+    Depends on vulnerable versions of babel-core
+    Depends on vulnerable versions of babel-eslint
+    Depends on vulnerable versions of babel-jest
+    Depends on vulnerable versions of babel-preset-react-app
+    Depends on vulnerable versions of css-loader
+    Depends on vulnerable versions of eslint
+    Depends on vulnerable versions of eslint-config-react-app
+    Depends on vulnerable versions of extract-text-webpack-plugin
+    Depends on vulnerable versions of file-loader
+    Depends on vulnerable versions of html-webpack-plugin
+    Depends on vulnerable versions of jest
+    Depends on vulnerable versions of postcss-flexbugs-fixes
+    Depends on vulnerable versions of postcss-loader
+    Depends on vulnerable versions of react-dev-utils
+    Depends on vulnerable versions of style-loader
+    Depends on vulnerable versions of sw-precache-webpack-plugin
+    Depends on vulnerable versions of url-loader
+    Depends on vulnerable versions of webpack
+    Depends on vulnerable versions of webpack-dev-server
+    node_modules/react-scripts
+  schema-utils  <=0.4.3
+  Depends on vulnerable versions of ajv
+  node_modules/schema-utils
+    extract-text-webpack-plugin  2.1.1 - 3.0.2
+    Depends on vulnerable versions of schema-utils
+    node_modules/extract-text-webpack-plugin
+    file-loader  1.1.0 - 1.1.6
+    Depends on vulnerable versions of schema-utils
+    node_modules/file-loader
+    postcss-loader  <=4.0.1
+    Depends on vulnerable versions of postcss
+    Depends on vulnerable versions of schema-utils
+    node_modules/postcss-loader
+    style-loader  0.18.0 - 0.19.1
+    Depends on vulnerable versions of schema-utils
+    node_modules/style-loader
+    url-loader  0.6.0 - 0.6.2
+    Depends on vulnerable versions of schema-utils
+    node_modules/url-loader
+  webpack  2.0.0-beta - 4.0.0-beta.3
+  Depends on vulnerable versions of ajv
+  Depends on vulnerable versions of json5
+  Depends on vulnerable versions of yargs
+  node_modules/webpack
+
+ansi-html  <0.0.8
+Severity: high
+Uncontrolled Resource Consumption in ansi-html - https://github.com/advisories/GHSA-whgm-jr23-g3j9
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/ansi-html
+  webpack-dev-server  <=5.2.0
+  Depends on vulnerable versions of ansi-html
+  Depends on vulnerable versions of bonjour
+  Depends on vulnerable versions of chokidar
+  Depends on vulnerable versions of http-proxy-middleware
+  Depends on vulnerable versions of ip
+  Depends on vulnerable versions of selfsigned
+  Depends on vulnerable versions of sockjs
+  Depends on vulnerable versions of sockjs-client
+  Depends on vulnerable versions of webpack-dev-middleware
+  Depends on vulnerable versions of yargs
+  node_modules/webpack-dev-server
+
+babel-traverse  *
+Severity: critical
+Babel vulnerable to arbitrary code execution when compiling specifically crafted malicious code - https://github.com/advisories/GHSA-67hx-6x53-jw92
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/babel-traverse
+  babel-core  5.8.20 - 7.0.0-beta.3
+  Depends on vulnerable versions of babel-helpers
+  Depends on vulnerable versions of babel-register
+  Depends on vulnerable versions of babel-template
+  Depends on vulnerable versions of babel-traverse
+  Depends on vulnerable versions of json5
+  node_modules/babel-core
+    babel-jest  6.0.0 - 24.0.0-alpha.16
+    Depends on vulnerable versions of babel-core
+    Depends on vulnerable versions of babel-plugin-istanbul
+    node_modules/babel-jest
+      jest-runtime  14.1.0 - 24.9.0 || 30.0.0-alpha.1 - 30.0.0-beta.2
+      Depends on vulnerable versions of babel-core
+      Depends on vulnerable versions of babel-jest
+      Depends on vulnerable versions of babel-plugin-istanbul
+      Depends on vulnerable versions of jest-config
+      Depends on vulnerable versions of jest-haste-map
+      Depends on vulnerable versions of jest-util
+      Depends on vulnerable versions of micromatch
+      node_modules/jest-runtime
+        jest-cli  0.10.2 - 24.9.0 || 30.0.0-alpha.1 - 30.0.0-beta.2
+        Depends on vulnerable versions of istanbul-api
+        Depends on vulnerable versions of istanbul-lib-instrument
+        Depends on vulnerable versions of jest-config
+        Depends on vulnerable versions of jest-environment-jsdom
+        Depends on vulnerable versions of jest-haste-map
+        Depends on vulnerable versions of jest-jasmine2
+        Depends on vulnerable versions of jest-message-util
+        Depends on vulnerable versions of jest-runtime
+        Depends on vulnerable versions of jest-snapshot
+        Depends on vulnerable versions of jest-util
+        Depends on vulnerable versions of micromatch
+        Depends on vulnerable versions of node-notifier
+        node_modules/jest-cli
+          jest  18.5.0-alpha.7da3df39 - 23.6.0
+          Depends on vulnerable versions of jest-cli
+          node_modules/jest
+    babel-register  *
+    Depends on vulnerable versions of babel-core
+    node_modules/babel-register
+  babel-eslint  4.1.7 || 5.0.0-beta1 - 8.0.1
+  Depends on vulnerable versions of babel-traverse
+  node_modules/babel-eslint
+    eslint-config-react-app  0.1.0 - 2.1.0
+    Depends on vulnerable versions of babel-eslint
+    node_modules/eslint-config-react-app
+  babel-helper-call-delegate  *
+  Depends on vulnerable versions of babel-traverse
+  node_modules/babel-helper-call-delegate
+  babel-helper-explode-assignable-expression  *
+  Depends on vulnerable versions of babel-traverse
+  node_modules/babel-helper-explode-assignable-expression
+    babel-helper-builder-binary-assignment-operator-visitor  *
+    Depends on vulnerable versions of babel-helper-explode-assignable-expression
+    node_modules/babel-helper-builder-binary-assignment-operator-visitor
+      babel-plugin-transform-exponentiation-operator  *
+      Depends on vulnerable versions of babel-helper-builder-binary-assignment-operator-visitor
+      node_modules/babel-plugin-transform-exponentiation-operator
+  babel-helper-function-name  *
+  Depends on vulnerable versions of babel-template
+  Depends on vulnerable versions of babel-traverse
+  node_modules/babel-helper-function-name
+    babel-helper-define-map  *
+    Depends on vulnerable versions of babel-helper-function-name
+    node_modules/babel-helper-define-map
+    babel-helper-remap-async-to-generator  *
+    Depends on vulnerable versions of babel-helper-function-name
+    Depends on vulnerable versions of babel-template
+    Depends on vulnerable versions of babel-traverse
+    node_modules/babel-helper-remap-async-to-generator
+      babel-plugin-transform-async-to-generator  *
+      Depends on vulnerable versions of babel-helper-remap-async-to-generator
+      node_modules/babel-plugin-transform-async-to-generator
+    babel-plugin-transform-class-properties  >=6.11.5
+    Depends on vulnerable versions of babel-helper-function-name
+    Depends on vulnerable versions of babel-template
+    node_modules/babel-plugin-transform-class-properties
+      babel-preset-react-app  0.1.0 - 3.1.2
+      Depends on vulnerable versions of babel-plugin-dynamic-import-node
+      Depends on vulnerable versions of babel-plugin-transform-class-properties
+      Depends on vulnerable versions of babel-preset-env
+      node_modules/babel-preset-react-app
+    babel-plugin-transform-es2015-function-name  *
+    Depends on vulnerable versions of babel-helper-function-name
+    node_modules/babel-plugin-transform-es2015-function-name
+  babel-helper-replace-supers  *
+  Depends on vulnerable versions of babel-template
+  Depends on vulnerable versions of babel-traverse
+  node_modules/babel-helper-replace-supers
+    babel-plugin-transform-es2015-object-super  *
+    Depends on vulnerable versions of babel-helper-replace-supers
+    node_modules/babel-plugin-transform-es2015-object-super
+  babel-plugin-transform-es2015-block-scoping  *
+  Depends on vulnerable versions of babel-template
+  Depends on vulnerable versions of babel-traverse
+  node_modules/babel-plugin-transform-es2015-block-scoping
+  babel-plugin-transform-es2015-classes  *
+  Depends on vulnerable versions of babel-helper-define-map
+  Depends on vulnerable versions of babel-helper-function-name
+  Depends on vulnerable versions of babel-helper-replace-supers
+  Depends on vulnerable versions of babel-template
+  Depends on vulnerable versions of babel-traverse
+  node_modules/babel-plugin-transform-es2015-classes
+    babel-preset-env  >=0.0.1
+    Depends on vulnerable versions of babel-plugin-transform-async-to-generator
+    Depends on vulnerable versions of babel-plugin-transform-es2015-block-scoping
+    Depends on vulnerable versions of babel-plugin-transform-es2015-classes
+    Depends on vulnerable versions of babel-plugin-transform-es2015-computed-properties
+    Depends on vulnerable versions of babel-plugin-transform-es2015-function-name
+    Depends on vulnerable versions of babel-plugin-transform-es2015-modules-amd
+    Depends on vulnerable versions of babel-plugin-transform-es2015-modules-commonjs
+    Depends on vulnerable versions of babel-plugin-transform-es2015-modules-systemjs
+    Depends on vulnerable versions of babel-plugin-transform-es2015-modules-umd
+    Depends on vulnerable versions of babel-plugin-transform-es2015-object-super
+    Depends on vulnerable versions of babel-plugin-transform-es2015-parameters
+    Depends on vulnerable versions of babel-plugin-transform-exponentiation-operator
+    node_modules/babel-preset-env
+  babel-plugin-transform-es2015-parameters  *
+  Depends on vulnerable versions of babel-helper-call-delegate
+  Depends on vulnerable versions of babel-template
+  Depends on vulnerable versions of babel-traverse
+  node_modules/babel-plugin-transform-es2015-parameters
+  babel-template  *
+  Depends on vulnerable versions of babel-traverse
+  node_modules/babel-template
+    babel-helpers  *
+    Depends on vulnerable versions of babel-template
+    node_modules/babel-helpers
+    babel-plugin-dynamic-import-node  <=1.1.0
+    Depends on vulnerable versions of babel-template
+    node_modules/babel-plugin-dynamic-import-node
+    babel-plugin-transform-es2015-computed-properties  *
+    Depends on vulnerable versions of babel-template
+    node_modules/babel-plugin-transform-es2015-computed-properties
+    babel-plugin-transform-es2015-modules-amd  *
+    Depends on vulnerable versions of babel-plugin-transform-es2015-modules-commonjs
+    Depends on vulnerable versions of babel-template
+    node_modules/babel-plugin-transform-es2015-modules-amd
+      babel-plugin-transform-es2015-modules-umd  *
+      Depends on vulnerable versions of babel-plugin-transform-es2015-modules-amd
+      Depends on vulnerable versions of babel-template
+      node_modules/babel-plugin-transform-es2015-modules-umd
+    babel-plugin-transform-es2015-modules-commonjs  <=7.0.0-beta.0
+    Depends on vulnerable versions of babel-template
+    node_modules/babel-plugin-transform-es2015-modules-commonjs
+    babel-plugin-transform-es2015-modules-systemjs  *
+    Depends on vulnerable versions of babel-template
+    node_modules/babel-plugin-transform-es2015-modules-systemjs
+  istanbul-lib-instrument  <=1.10.2
+  Depends on vulnerable versions of babel-template
+  Depends on vulnerable versions of babel-traverse
+  node_modules/istanbul-lib-instrument
+    babel-plugin-istanbul  <=5.0.0
+    Depends on vulnerable versions of istanbul-lib-instrument
+    Depends on vulnerable versions of test-exclude
+    node_modules/babel-plugin-istanbul
+    istanbul-api  <=1.3.7
+    Depends on vulnerable versions of istanbul-lib-instrument
+    node_modules/istanbul-api
+
+braces  <=3.0.2
+Severity: high
+Regular Expression Denial of Service in braces - https://github.com/advisories/GHSA-g95f-p29q-9xw4
+Uncontrolled resource consumption in braces - https://github.com/advisories/GHSA-grv7-fg5c-xmjg
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/braces
+node_modules/watchpack-chokidar2/node_modules/braces
+node_modules/webpack-dev-server/node_modules/braces
+  chokidar  1.3.0 - 2.1.8
+  Depends on vulnerable versions of anymatch
+  Depends on vulnerable versions of braces
+  Depends on vulnerable versions of readdirp
+  node_modules/watchpack-chokidar2/node_modules/chokidar
+  node_modules/webpack-dev-server/node_modules/chokidar
+    watchpack-chokidar2  *
+    Depends on vulnerable versions of chokidar
+    node_modules/watchpack-chokidar2
+      watchpack  1.7.2 - 1.7.5
+      Depends on vulnerable versions of watchpack-chokidar2
+      node_modules/watchpack
+  micromatch  <=4.0.7
+  Depends on vulnerable versions of braces
+  node_modules/micromatch
+  node_modules/watchpack-chokidar2/node_modules/micromatch
+  node_modules/webpack-dev-server/node_modules/micromatch
+    anymatch  1.2.0 - 2.0.0
+    Depends on vulnerable versions of micromatch
+    node_modules/anymatch
+    node_modules/watchpack-chokidar2/node_modules/anymatch
+      sane  1.0.4 - 4.1.0
+      Depends on vulnerable versions of anymatch
+      Depends on vulnerable versions of exec-sh
+      node_modules/sane
+        jest-haste-map  18.1.0 - 26.6.2
+        Depends on vulnerable versions of micromatch
+        Depends on vulnerable versions of sane
+        node_modules/jest-haste-map
+    http-proxy-middleware  <=2.0.7-beta.1
+    Depends on vulnerable versions of micromatch
+    node_modules/http-proxy-middleware
+    jest-message-util  18.5.0-alpha.7da3df39 - 24.9.0
+    Depends on vulnerable versions of micromatch
+    node_modules/jest-message-util
+      jest-jasmine2  18.5.0-alpha.7da3df39 - 24.9.0 || 30.0.0-alpha.1 - 30.0.0-beta.2
+      Depends on vulnerable versions of jest-matchers
+      Depends on vulnerable versions of jest-message-util
+      Depends on vulnerable versions of jest-snapshot
+      node_modules/jest-jasmine2
+        jest-config  12.1.1-alpha.2935e14d - 25.5.4 || 30.0.0-alpha.1 - 30.0.0-beta.2
+        Depends on vulnerable versions of jest-environment-jsdom
+        Depends on vulnerable versions of jest-environment-node
+        Depends on vulnerable versions of jest-jasmine2
+        node_modules/jest-config
+      jest-matchers  >=18.5.0-alpha.7da3df39
+      Depends on vulnerable versions of jest-message-util
+      node_modules/jest-matchers
+      jest-util  18.5.0-alpha.7da3df39 - 24.0.0
+      Depends on vulnerable versions of jest-message-util
+      node_modules/jest-util
+        jest-environment-jsdom  10.0.2 - 25.5.0
+        Depends on vulnerable versions of jest-util
+        Depends on vulnerable versions of jsdom
+        node_modules/jest-environment-jsdom
+        jest-environment-node  18.5.0-alpha.7da3df39 - 23.4.0 || 30.0.0-alpha.1 - 30.0.0-beta.2
+        Depends on vulnerable versions of jest-util
+        node_modules/jest-environment-node
+        jest-snapshot  18.5.0-alpha.7da3df39 - 21.0.0-beta.1 || 30.0.0-alpha.1 - 30.0.0-beta.2
+        Depends on vulnerable versions of jest-util
+        node_modules/jest-snapshot
+    readdirp  2.2.0 - 2.2.1
+    Depends on vulnerable versions of micromatch
+    node_modules/watchpack-chokidar2/node_modules/readdirp
+    node_modules/webpack-dev-server/node_modules/readdirp
+    test-exclude  <=4.2.3
+    Depends on vulnerable versions of micromatch
+    node_modules/test-exclude
+
+color-string  <1.5.5
+Severity: moderate
+Regular Expression Denial of Service (ReDOS) - https://github.com/advisories/GHSA-257v-vj4p-3w2h
+fix available via `npm audit fix`
+node_modules/color-string
+  color  <=0.11.4
+  Depends on vulnerable versions of color-string
+  node_modules/color
+    colormin  *
+    Depends on vulnerable versions of color
+    node_modules/colormin
+      postcss-colormin  <=4.0.3
+      Depends on vulnerable versions of colormin
+      Depends on vulnerable versions of postcss
+      node_modules/postcss-colormin
+
+cross-spawn  <6.0.6
+Severity: high
+Regular Expression Denial of Service (ReDoS) in cross-spawn - https://github.com/advisories/GHSA-3xgq-45jj-v275
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/eslint/node_modules/cross-spawn
+node_modules/execa/node_modules/cross-spawn
+node_modules/react-dev-utils/node_modules/cross-spawn
+  execa  0.5.0 - 0.9.0
+  Depends on vulnerable versions of cross-spawn
+  node_modules/execa
+    os-locale  2.0.0 - 3.0.0
+    Depends on vulnerable versions of execa
+    Depends on vulnerable versions of mem
+    node_modules/webpack/node_modules/os-locale
+      yargs  4.0.0-alpha1 - 7.0.0-alpha.3 || 7.1.1 || 8.0.0-candidate.0 - 12.0.5
+      Depends on vulnerable versions of os-locale
+      Depends on vulnerable versions of yargs-parser
+      Depends on vulnerable versions of yargs-parser
+      node_modules/webpack-dev-server/node_modules/yargs
+      node_modules/webpack/node_modules/yargs
+    term-size  1.0.0 - 1.2.0
+    Depends on vulnerable versions of execa
+    node_modules/term-size
+      boxen  1.2.0 - 3.2.0
+      Depends on vulnerable versions of term-size
+      node_modules/boxen
+        update-notifier  0.2.0 - 5.1.0
+        Depends on vulnerable versions of boxen
+        Depends on vulnerable versions of latest-version
+        node_modules/update-notifier
+          sw-precache  >=1.2.2
+          Depends on vulnerable versions of lodash.template
+          Depends on vulnerable versions of meow
+          Depends on vulnerable versions of update-notifier
+          node_modules/sw-precache
+            sw-precache-webpack-plugin  *
+            Depends on vulnerable versions of sw-precache
+            node_modules/sw-precache-webpack-plugin
+  react-dev-utils  0.2.0 - 12.0.0-next.60
+  Depends on vulnerable versions of cross-spawn
+  Depends on vulnerable versions of inquirer
+  Depends on vulnerable versions of recursive-readdir
+  Depends on vulnerable versions of sockjs-client
+  node_modules/react-dev-utils
+
+eventsource  <1.1.1
+Severity: critical
+Exposure of Sensitive Information in eventsource - https://github.com/advisories/GHSA-6h5x-7c5m-7cr7
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/eventsource
+  sockjs-client  1.0.0-beta.4 - 1.1.5
+  Depends on vulnerable versions of eventsource
+  node_modules/sockjs-client
+  node_modules/webpack-dev-server/node_modules/sockjs-client
+
+form-data  <2.5.4
+Severity: critical
+form-data uses unsafe random function in form-data for choosing boundary - https://github.com/advisories/GHSA-fjxv-7rqg-78g4
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/form-data
+  request  *
+  Depends on vulnerable versions of form-data
+  Depends on vulnerable versions of tough-cookie
+  node_modules/request
+    jsdom  0.1.20 || 0.2.0 - 16.5.3
+    Depends on vulnerable versions of request
+    Depends on vulnerable versions of tough-cookie
+    node_modules/jsdom
+
+got  <11.8.5
+Severity: moderate
+Got allows a redirect to a UNIX socket - https://github.com/advisories/GHSA-pfrx-2q88-qq97
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/got
+  package-json  <=6.5.0
+  Depends on vulnerable versions of got
+  node_modules/package-json
+    latest-version  0.2.0 - 5.1.0
+    Depends on vulnerable versions of package-json
+    node_modules/latest-version
+
+html-minifier  *
+Severity: high
+kangax html-minifier REDoS vulnerability - https://github.com/advisories/GHSA-pfq8-rq6v-vf5m
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/html-minifier
+  html-webpack-plugin  1.4.0 - 4.0.0-beta.14
+  Depends on vulnerable versions of html-minifier
+  Depends on vulnerable versions of loader-utils
+  node_modules/html-webpack-plugin
+
+
+ip  *
+Severity: high
+ip SSRF improper categorization in isPublic - https://github.com/advisories/GHSA-2p57-rm9w-gvfp
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/ip
+  dns-packet  <=5.2.4
+  Depends on vulnerable versions of ip
+  node_modules/dns-packet
+    multicast-dns  6.0.0 - 7.2.2
+    Depends on vulnerable versions of dns-packet
+    node_modules/multicast-dns
+      bonjour  >=3.3.1
+      Depends on vulnerable versions of multicast-dns
+      node_modules/bonjour
+
+is-svg  2.1.0 - 4.2.2
+Severity: high
+ReDOS in IS-SVG - https://github.com/advisories/GHSA-r8j5-h5cx-65gg
+Regular Expression Denial of Service (ReDoS) - https://github.com/advisories/GHSA-7r28-3m3f-r2pr
+fix available via `npm audit fix`
+node_modules/is-svg
+
+js-yaml  <=3.14.1
+Severity: high
+Denial of Service in js-yaml - https://github.com/advisories/GHSA-2pr6-76vf-7546
+Code Injection in js-yaml - https://github.com/advisories/GHSA-8j8c-7jfh-h6hx
+js-yaml has prototype pollution in merge (<<) - https://github.com/advisories/GHSA-mh29-5h37-fv8m
+fix available via `npm audit fix`
+node_modules/js-yaml
+node_modules/svgo/node_modules/js-yaml
+  svgo  0.4.2 - 1.0.5
+  Depends on vulnerable versions of js-yaml
+  node_modules/svgo
+    postcss-svgo  <=4.0.3
+    Depends on vulnerable versions of postcss
+    Depends on vulnerable versions of svgo
+    node_modules/postcss-svgo
+
+json5  <1.0.2
+Severity: high
+Prototype Pollution in JSON5 via Parse Method - https://github.com/advisories/GHSA-9c47-m6qq-7p4h
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/json5
+  loader-utils  <=1.4.0
+  Depends on vulnerable versions of json5
+  node_modules/html-webpack-plugin/node_modules/loader-utils
+
+
+lodash.template  *
+Severity: high
+Command Injection in lodash - https://github.com/advisories/GHSA-35jh-r3h4-6jhm
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/lodash.template
+
+marked  <=4.0.9
+Severity: high
+Marked ReDoS due to email addresses being evaluated in quadratic time - https://github.com/advisories/GHSA-xf5p-87ch-gxw2
+Inefficient Regular Expression Complexity in marked - https://github.com/advisories/GHSA-rrrm-qjm4-v8hf
+Inefficient Regular Expression Complexity in marked - https://github.com/advisories/GHSA-5v2h-r2cx-5xgj
+fix available via `npm audit fix`
+node_modules/marked
+
+mem  <4.0.0
+Severity: moderate
+Denial of Service in mem - https://github.com/advisories/GHSA-4xcv-9jjx-gfj3
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/mem
+
+merge  <2.1.1
+Severity: high
+Prototype Pollution in merge - https://github.com/advisories/GHSA-7wpw-2hjm-89gp
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/merge
+  exec-sh  <=0.3.1
+  Depends on vulnerable versions of merge
+  node_modules/exec-sh
+
+
+minimatch  <3.0.5
+Severity: high
+minimatch ReDoS vulnerability - https://github.com/advisories/GHSA-f8q6-p94x-37v3
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/recursive-readdir/node_modules/minimatch
+  recursive-readdir  1.2.0 - 2.2.2
+  Depends on vulnerable versions of minimatch
+  node_modules/recursive-readdir
+
+node-forge  <=1.3.1
+Severity: high
+Prototype Pollution in node-forge debug API. - https://github.com/advisories/GHSA-5rrq-pxf6-6jx5
+URL parsing in node-forge could lead to undesired behavior. - https://github.com/advisories/GHSA-gf8q-jrpm-jvxq
+Improper Verification of Cryptographic Signature in `node-forge` - https://github.com/advisories/GHSA-2r2c-g63r-vccr
+Open Redirect in node-forge - https://github.com/advisories/GHSA-8fr3-hfg3-gpgp
+Improper Verification of Cryptographic Signature in node-forge - https://github.com/advisories/GHSA-x4jg-mjrx-434g
+Improper Verification of Cryptographic Signature in node-forge - https://github.com/advisories/GHSA-cfm4-qjh2-4765
+node-forge has ASN.1 Unbounded Recursion - https://github.com/advisories/GHSA-554w-wpv2-vw27
+node-forge is vulnerable to ASN.1 OID Integer Truncation - https://github.com/advisories/GHSA-65ch-62r8-g69g
+node-forge has an Interpretation Conflict vulnerability via its ASN.1 Validator Desynchronization - https://github.com/advisories/GHSA-5gfm-wpxj-wjgq
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/node-forge
+  selfsigned  1.1.1 - 1.10.14
+  Depends on vulnerable versions of node-forge
+  node_modules/selfsigned
+
+node-notifier  <8.0.1
+Severity: moderate
+OS Command Injection in node-notifier - https://github.com/advisories/GHSA-5fw9-fq32-wv5p
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/node-notifier
+
+postcss  <=8.4.30
+Severity: moderate
+Regular Expression Denial of Service in postcss - https://github.com/advisories/GHSA-566m-qj78-rww5
+PostCSS line return parsing error - https://github.com/advisories/GHSA-7fh5-64p2-3v2j
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/css-loader/node_modules/postcss
+node_modules/cssnano/node_modules/postcss
+node_modules/postcss
+node_modules/postcss-calc/node_modules/postcss
+node_modules/postcss-colormin/node_modules/postcss
+node_modules/postcss-convert-values/node_modules/postcss
+node_modules/postcss-discard-comments/node_modules/postcss
+node_modules/postcss-discard-duplicates/node_modules/postcss
+node_modules/postcss-discard-empty/node_modules/postcss
+node_modules/postcss-discard-overridden/node_modules/postcss
+node_modules/postcss-discard-unused/node_modules/postcss
+node_modules/postcss-filter-plugins/node_modules/postcss
+node_modules/postcss-merge-idents/node_modules/postcss
+node_modules/postcss-merge-longhand/node_modules/postcss
+node_modules/postcss-merge-rules/node_modules/postcss
+node_modules/postcss-minify-font-values/node_modules/postcss
+node_modules/postcss-minify-gradients/node_modules/postcss
+node_modules/postcss-minify-params/node_modules/postcss
+node_modules/postcss-minify-selectors/node_modules/postcss
+node_modules/postcss-normalize-charset/node_modules/postcss
+node_modules/postcss-normalize-url/node_modules/postcss
+node_modules/postcss-ordered-values/node_modules/postcss
+node_modules/postcss-reduce-idents/node_modules/postcss
+node_modules/postcss-reduce-initial/node_modules/postcss
+node_modules/postcss-reduce-transforms/node_modules/postcss
+node_modules/postcss-svgo/node_modules/postcss
+node_modules/postcss-unique-selectors/node_modules/postcss
+node_modules/postcss-zindex/node_modules/postcss
+  autoprefixer  1.0.20131222 - 9.8.8
+  Depends on vulnerable versions of postcss
+  node_modules/autoprefixer
+  node_modules/cssnano/node_modules/autoprefixer
+    cssnano  <=4.1.11
+    Depends on vulnerable versions of autoprefixer
+    Depends on vulnerable versions of postcss
+    Depends on vulnerable versions of postcss-calc
+    Depends on vulnerable versions of postcss-colormin
+    Depends on vulnerable versions of postcss-convert-values
+    Depends on vulnerable versions of postcss-discard-comments
+    Depends on vulnerable versions of postcss-discard-duplicates
+    Depends on vulnerable versions of postcss-discard-empty
+    Depends on vulnerable versions of postcss-discard-overridden
+    Depends on vulnerable versions of postcss-discard-unused
+    Depends on vulnerable versions of postcss-filter-plugins
+    Depends on vulnerable versions of postcss-merge-idents
+    Depends on vulnerable versions of postcss-merge-longhand
+    Depends on vulnerable versions of postcss-merge-rules
+    Depends on vulnerable versions of postcss-minify-font-values
+    Depends on vulnerable versions of postcss-minify-gradients
+    Depends on vulnerable versions of postcss-minify-params
+    Depends on vulnerable versions of postcss-minify-selectors
+    Depends on vulnerable versions of postcss-normalize-charset
+    Depends on vulnerable versions of postcss-normalize-url
+    Depends on vulnerable versions of postcss-ordered-values
+    Depends on vulnerable versions of postcss-reduce-idents
+    Depends on vulnerable versions of postcss-reduce-initial
+    Depends on vulnerable versions of postcss-reduce-transforms
+    Depends on vulnerable versions of postcss-svgo
+    Depends on vulnerable versions of postcss-unique-selectors
+    Depends on vulnerable versions of postcss-zindex
+    node_modules/cssnano
+      css-loader  0.15.0 - 4.3.0
+      Depends on vulnerable versions of cssnano
+      Depends on vulnerable versions of icss-utils
+      Depends on vulnerable versions of postcss
+      Depends on vulnerable versions of postcss-modules-extract-imports
+      Depends on vulnerable versions of postcss-modules-local-by-default
+      Depends on vulnerable versions of postcss-modules-scope
+      Depends on vulnerable versions of postcss-modules-values
+      node_modules/css-loader
+  icss-utils  <=4.1.1
+  Depends on vulnerable versions of postcss
+  node_modules/icss-utils
+  postcss-calc  4.1.0 - 7.0.5
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-calc
+  postcss-convert-values  <=4.0.1
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-convert-values
+  postcss-discard-comments  <=4.0.2
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-discard-comments
+  postcss-discard-duplicates  1.1.0 - 4.0.2
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-discard-duplicates
+  postcss-discard-empty  1.1.0 - 4.0.1
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-discard-empty
+  postcss-discard-overridden  <=4.0.1
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-discard-overridden
+  postcss-discard-unused  <=4.0.1
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-discard-unused
+  postcss-filter-plugins  *
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-filter-plugins
+  postcss-flexbugs-fixes  <=4.2.1
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-flexbugs-fixes
+  postcss-merge-idents  <=4.0.1
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-merge-idents
+  postcss-merge-longhand  <=4.0.11
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-merge-longhand
+  postcss-merge-rules  <=4.0.3
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-merge-rules
+  postcss-minify-font-values  <=4.0.2
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-minify-font-values
+  postcss-minify-gradients  <=4.0.2
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-minify-gradients
+  postcss-minify-params  <=4.0.2
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-minify-params
+  postcss-minify-selectors  <=4.0.2
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-minify-selectors
+  postcss-modules-extract-imports  <=2.0.0
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-modules-extract-imports
+  postcss-modules-local-by-default  <=3.0.3
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-modules-local-by-default
+  postcss-modules-scope  <=2.2.0
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-modules-scope
+  postcss-modules-values  <=3.0.0
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-modules-values
+  postcss-normalize-charset  <=4.0.1
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-normalize-charset
+  postcss-normalize-url  1.1.0 - 4.0.1
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-normalize-url
+  postcss-ordered-values  <=4.1.2
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-ordered-values
+  postcss-reduce-idents  <=4.0.2
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-reduce-idents
+  postcss-reduce-initial  <=4.0.3
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-reduce-initial
+  postcss-reduce-transforms  <=4.0.2
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-reduce-transforms
+  postcss-unique-selectors  <=4.0.1
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-unique-selectors
+  postcss-zindex  1.1.1 - 4.0.1
+  Depends on vulnerable versions of postcss
+  node_modules/postcss-zindex
+
+
+
+sockjs  <0.3.20
+Severity: moderate
+Improper Input Validation in SocksJS-Node - https://github.com/advisories/GHSA-c9g6-9335-x697
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/sockjs
+
+tmp  <=0.2.3
+tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter - https://github.com/advisories/GHSA-52f5-9888-hmc6
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/tmp
+  external-editor  >=1.1.1
+  Depends on vulnerable versions of tmp
+  node_modules/external-editor
+    inquirer  3.0.0 - 8.2.6 || 9.0.0 - 9.3.7
+    Depends on vulnerable versions of external-editor
+    node_modules/inquirer
+
+tough-cookie  <4.1.3
+Severity: moderate
+tough-cookie Prototype Pollution vulnerability - https://github.com/advisories/GHSA-72xf-g2v4-qvf3
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/tough-cookie
+
+trim-newlines  <3.0.1
+Severity: high
+Uncontrolled Resource Consumption in trim-newlines - https://github.com/advisories/GHSA-7p7h-4mm5-852v
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/trim-newlines
+  meow  3.4.0 - 5.0.0
+  Depends on vulnerable versions of trim-newlines
+  node_modules/meow
+
+webpack-dev-middleware  <=5.3.3
+Severity: high
+Path traversal in webpack-dev-middleware - https://github.com/advisories/GHSA-wr3j-pwj9-hqq6
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/webpack-dev-middleware
+
+
+yargs-parser  <=5.0.0 || 6.0.0 - 13.1.1
+Severity: moderate
+yargs-parser Vulnerable to Prototype Pollution - https://github.com/advisories/GHSA-p9pc-299p-vxgp
+yargs-parser Vulnerable to Prototype Pollution - https://github.com/advisories/GHSA-p9pc-299p-vxgp
+fix available via `npm audit fix --force`
+Will install react-scripts@5.0.1, which is a breaking change
+node_modules/webpack-dev-server/node_modules/yargs-parser
+node_modules/webpack/node_modules/yargs-parser
+
+155 vulnerabilities (3 low, 70 moderate, 37 high, 45 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
